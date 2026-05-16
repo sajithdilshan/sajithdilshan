@@ -1,8 +1,12 @@
 ### Hi there, I'm Sajith 👋 (He/Him 🏳️‍🌈)
 
-I am a Senior Software Engineer from Sri Lanka 🇱🇰 currently living in Berlin/Germany 🇩🇪 and working at [lemon.markets](https://www.lemon.markets/). My favorite programming language is Kotlin and IntelliJIdea is the best IDE ever.
+Senior Software Engineer · Berlin, Germany
 
-Apart from coding I just love Butterbrezel🥨, Ice Skating ⛸, ice coffee + 🥛 with a lot of sugar and traveling ✈️ all around the world 🌏
+Originally from Sri Lanka 🇱🇰. I studied Computer Science & Engineering at the [University of Moratuwa](http://www.mrt.ac.lk/web/) (class of 2015) and I build things at [lemon.markets](https://www.lemon.markets/).
+
+_Favorite stack:_ Kotlin · IntelliJ IDEA
+
+_When I’m not coding:_ Butterbrezel 🥨, ice skating ⛸️, very sweet iced coffee ☕🥛, and traveling ✈️ 🌏
 
 <!--
 I have no idea why you wanted to look at the raw file, anyways here is the last verse from my favorite poem
