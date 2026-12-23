@@ -1,12 +1,7 @@
-### Hi there, I'm Sajith 👋 (He/Him 🏳️‍🌈)
-
-Senior Software Engineer · Berlin, Germany
-
-Originally from Sri Lanka 🇱🇰. I studied Computer Science & Engineering at the [University of Moratuwa](http://www.mrt.ac.lk/web/) (class of 2015) and I build things at [lemon.markets](https://www.lemon.markets/).
-
-_Favorite stack:_ Kotlin · IntelliJ IDEA
-
-_When I’m not coding:_ Butterbrezel 🥨, ice skating ⛸️, very sweet iced coffee ☕🥛, and traveling ✈️ 🌏
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.svg">
+  <img src="assets/screen-light.svg" alt="Sajith Edirisinghe, Staff Software Engineer in Berlin (he/him). Originally from Sri Lanka, studied Computer Science and Engineering at the University of Moratuwa (class of 2015), building things at lemon.markets. Favourite stack: Kotlin, IntelliJ IDEA, Python and PyCharm. When not coding: Butterbrezel, ice skating, very sweet iced coffee and traveling." width="100%">
+</picture>
 
 <!--
 I have no idea why you wanted to look at the raw file, anyways here is the last verse from my favorite poem
